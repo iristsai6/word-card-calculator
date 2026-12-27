@@ -25,6 +25,8 @@ button:disabled{opacity:.35;cursor:default}
 .row small{display:block;font-size:15px;font-weight:500;color:#4a4f5c}
 .step{width:52px;height:52px;border-radius:16px;border:0;background:#ffe27a;color:#1f2430;font-size:32px;line-height:1}
 .row[hidden]{display:none}
+.one{display:inline-block;font-size:min(17px,calc((100vw - 96px)/19.6))}
+@media(min-width:350px){.one{white-space:nowrap}}
 .nw{display:inline-block;white-space:nowrap}
 #rows .row{gap:6px;padding:12px 10px}
 #rows .row div.name{font-size:18px}
@@ -83,7 +85,7 @@ button:disabled{opacity:.35;cursor:default}
 </ul>
 <h2 style="margin:14px 0 8px;font-size:20px;color:#1f3a68">什麼時候換</h2>
 <div style="background:#fff0f4;border-radius:12px;padding:10px 12px;font-size:17px;font-weight:500"><b style="display:block">現在到 12 月 31 日</b>什麼時候換都可以</div>
-<div style="background:#eaf2ff;border-radius:12px;padding:10px 12px;margin-top:8px;font-size:17px;font-weight:500"><b style="display:block">從 1 月 1 日開始</b>只能用 <b>2 個月內</b>的<br>考卷、作業單和小說來換<br>超過 2 個月就不能用了</div>
+<div style="background:#eaf2ff;border-radius:12px;padding:10px 12px;margin-top:8px;font-size:17px;font-weight:500"><b style="display:block">從 1 月 1 日開始</b><span class="one">只能用 <b>2 個月內</b>的考卷、作業單和小說來換</span><br><b style="color:#d0021b">超過 2 個月就不能用了</b></div>
 </section>
 </div>
 <div id="tab-date" hidden>
