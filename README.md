@@ -1,4 +1,4 @@
-** # 換字卡計算機 **[https://iristsai6.github.io/word-card-calculator/]
+# [換字卡計算機](https://iristsai6.github.io/word-card-calculator/)
 
 給小朋友用的字卡兌換小工具。按按鈕放進小說、作業單和考卷的數量，就會算出可以換幾本字卡。
 
