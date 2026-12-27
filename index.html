@@ -95,7 +95,7 @@ button:disabled{opacity:.35;cursor:default}
 </section>
 </div>
 <div id="tab-date" hidden>
-<div id="today" style="margin-top:16px;background:#1f3a68;color:#fff;border-radius:18px;padding:12px;text-align:center;font-size:21px"></div>
+<button type="button" id="today" style="width:100%;border:0;font:inherit;margin-top:16px;background:#1f3a68;color:#fff;border-radius:18px;padding:12px;text-align:center;font-size:21px"></button>
 <section id="cal" style="margin-top:16px;background:#fff;border-radius:20px;padding:14px 12px">
 <div class="calHead"><button type="button" id="prevM" aria-label="上個月">‹</button><b id="calTitle"></b><button type="button" id="nextM" aria-label="下個月">›</button></div>
 <div class="calGrid calWeek"><span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span></div>
@@ -139,7 +139,8 @@ function draw(){
   $('nbRow').hidden=!fives;
   document.querySelectorAll('.step').forEach(e=>{const k=e.dataset.k,v=s[k]+Number(e.dataset.d);e.disabled=v<0||v>(k==='nb'?fives:150)});
 }
-{const t=new Date();$('today').textContent='今天是 '+t.getFullYear()+' 年 '+(t.getMonth()+1)+' 月 '+t.getDate()+' 日'}
+{const t=new Date();$('today').innerHTML='今天是 '+t.getFullYear()+' 年 '+(t.getMonth()+1)+' 月 '+t.getDate()+' 日<br><small>點一下跳到今天</small>'}
+$('today').onclick=()=>{const t=new Date(),p=x=>String(x).padStart(2,'0');$('day').value=t.getFullYear()+'-'+p(t.getMonth()+1)+'-'+p(t.getDate());view=null;showSince()};
 $('qrIcon').onclick=()=>$('qrBox').showModal();
 function plus2(t){
   const y=t.getFullYear(),m=t.getMonth()+2;
@@ -203,7 +204,7 @@ function show(t){
 }
 document.addEventListener('click',e=>{
   const b=e.target.closest('button');if(b&&b.dataset.tab){show(b.dataset.tab);return}
-  if(!b||b.id==='qrIcon'||b.closest('dialog')||b.closest('#cal'))return;
+  if(!b||b.id==='qrIcon'||b.id==='today'||b.closest('dialog')||b.closest('#cal'))return;
   if(b.id==='reset'){view=null;setToday();$('got').value='';showUntil()}
   if(b.id==='reset')s={b:0,w:0,q:0,nb:0};else s[b.dataset.k]+=Number(b.dataset.d);
   draw();
