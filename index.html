@@ -139,7 +139,7 @@ function draw(){
   $('nbRow').hidden=!fives;
   document.querySelectorAll('.step').forEach(e=>{const k=e.dataset.k,v=s[k]+Number(e.dataset.d);e.disabled=v<0||v>(k==='nb'?fives:150)});
 }
-{const t=new Date();$('today').innerHTML='今天是 '+t.getFullYear()+' 年 '+(t.getMonth()+1)+' 月 '+t.getDate()+' 日<br><small>點一下跳到今天</small>'}
+{const t=new Date();$('today').innerHTML='今天是 '+t.getFullYear()+' 年 '+(t.getMonth()+1)+' 月 '+t.getDate()+' 日<small style="display:block;margin-top:4px;font-size:14px;color:#b6bcc8;font-weight:400">點一下跳到今天</small>'}
 $('today').onclick=()=>{const t=new Date(),p=x=>String(x).padStart(2,'0');$('day').value=t.getFullYear()+'-'+p(t.getMonth()+1)+'-'+p(t.getDate());view=null;showSince()};
 $('qrIcon').onclick=()=>$('qrBox').showModal();
 function plus2(t){
