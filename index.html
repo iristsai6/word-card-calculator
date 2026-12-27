@@ -105,10 +105,10 @@ button:disabled{opacity:.35;cursor:default}
 const items=[
  {k:'b',name:'看完的小說',unit:'本',c:'#f08aa8'},
  {k:'w',name:'全對的作業單',unit:'張',c:'#6fbf8b'},
- {k:'q',name:'85 分以上考卷',unit:'張',c:'#6ea8e8'}];
+ {k:'q',name:'85 分以上|考卷',unit:'張',c:'#6ea8e8'}];
 const $=id=>document.getElementById(id);
 let s={b:0,w:0,q:0,nb:0};
-$('rows').innerHTML=items.map(i=>`<div class="row" style="border-color:${i.c}"><div class="name">${i.name.split('的').map((t,n,a)=>`<span class="nw">${t}${n<a.length-1?'的':''}</span>`).join('')}<small id="m-${i.k}"></small></div><button class="step" data-k="${i.k}" data-d="-1" aria-label="${i.name}減一">−</button><span class="num" id="n-${i.k}">0</span><button class="step" data-k="${i.k}" data-d="1" aria-label="${i.name}加一">＋</button><div class="more"><button class="step" data-k="${i.k}" data-d="5" aria-label="${i.name}加5">＋5</button><button class="step" data-k="${i.k}" data-d="10" aria-label="${i.name}加10">＋10</button></div></div>`).join('');
+$('rows').innerHTML=items.map(i=>`<div class="row" style="border-color:${i.c}"><div class="name">${i.name.replace('的','的|').split('|').map(t=>`<span class="nw">${t}</span>`).join('')}<small id="m-${i.k}"></small></div><button class="step" data-k="${i.k}" data-d="-1" aria-label="${i.name.replace('|','')}減一">−</button><span class="num" id="n-${i.k}">0</span><button class="step" data-k="${i.k}" data-d="1" aria-label="${i.name.replace('|','')}加一">＋</button><div class="more"><button class="step" data-k="${i.k}" data-d="5" aria-label="${i.name.replace('|','')}加5">＋5</button><button class="step" data-k="${i.k}" data-d="10" aria-label="${i.name.replace('|','')}加10">＋10</button></div></div>`).join('');
 function draw(){
   const fives=Math.floor(s.q/5), threes=Math.floor(s.q%5/3);
   s.nb=Math.min(s.nb,fives);
