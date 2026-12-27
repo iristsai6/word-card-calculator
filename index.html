@@ -62,7 +62,6 @@ button:disabled{opacity:.35;cursor:default}
 </div>
 <button id="reset" style="display:block;width:100%;margin-top:14px;padding:14px;border-radius:18px;border:0;background:#b8144a;color:#fff;font-size:22px">重新算</button>
 <style>
-#qrBtn{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;margin-top:12px;padding:14px;border-radius:18px;border:0;background:#1f3a68;color:#fff;font-size:22px}
 #qrBox{border:0;border-radius:32px;padding:0;width:min(330px,86vw);text-align:center;background:#fff6dc;color:#1f2430;overflow:auto}
 #qrBox::backdrop{background:rgba(20,30,60,.65)}
 .qrHead{background:#1f3a68;color:#ffe27a;font-size:26px;padding:18px 12px 34px}
@@ -71,7 +70,6 @@ button:disabled{opacity:.35;cursor:default}
 .qrCard svg{display:block;width:100%;height:auto}
 #qrBox form button{margin:16px 0 20px;padding:12px 56px;border-radius:999px;border:0;background:#b8144a;color:#fff;font-size:20px}
 </style>
-<button id="qrBtn" type="button"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h-3zM21 14v7h-7M21 17v0"/></svg>用手機自己算</button>
 <dialog id="qrBox" aria-label="用手機掃 QR code">
 <div class="qrHead">用手機掃一掃<span>打開相機對準方塊</span></div>
 <div class="qrCard" role="img" aria-label="換字卡計算機網址的 QR code"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" class="segno"><path fill="#fff" d="M0 0h41v41h-41z"/><path class="qrline" stroke="#000" d="M4 4.5h7m3 0h2m2 0h1m3 0h1m2 0h1m4 0h7m-33 1h1m5 0h1m1 0h2m1 0h1m1 0h2m1 0h2m6 0h1m1 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m2 0h1m1 0h1m2 0h3m1 0h3m3 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h3m8 0h1m2 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m6 0h1m1 0h1m1 0h2m2 0h3m2 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m4 0h1m1 0h2m1 0h1m1 0h1m1 0h2m2 0h1m1 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-25 1h1m2 0h2m1 0h1m3 0h1m3 0h1m-23 1h1m5 0h1m1 0h4m1 0h5m2 0h1m1 0h2m1 0h2m2 0h3m-32 1h1m1 0h1m1 0h1m4 0h2m1 0h1m2 0h1m3 0h1m2 0h2m4 0h3m-31 1h1m5 0h1m1 0h1m3 0h1m2 0h2m1 0h1m1 0h3m5 0h1m1 0h2m-30 1h1m1 0h2m3 0h3m2 0h3m6 0h9m-32 1h1m4 0h5m1 0h1m1 0h2m1 0h3m1 0h1m2 0h2m1 0h2m-28 1h2m1 0h1m3 0h2m5 0h1m1 0h1m3 0h1m2 0h1m2 0h2m2 0h3m-33 1h2m1 0h2m1 0h1m1 0h2m1 0h2m6 0h1m1 0h1m3 0h2m2 0h1m1 0h1m-32 1h1m2 0h1m3 0h1m1 0h1m3 0h3m3 0h1m5 0h1m1 0h1m1 0h2m1 0h1m-33 1h3m1 0h1m1 0h2m2 0h1m1 0h1m4 0h1m1 0h1m2 0h1m2 0h1m1 0h2m3 0h1m-31 1h2m1 0h1m1 0h3m1 0h5m1 0h5m1 0h1m2 0h1m2 0h2m1 0h1m-32 1h3m1 0h2m1 0h2m2 0h4m3 0h1m3 0h1m1 0h3m1 0h4m-31 1h3m2 0h5m1 0h1m1 0h6m1 0h1m1 0h2m2 0h3m-30 1h1m2 0h9m3 0h1m5 0h2m1 0h1m1 0h3m1 0h1m-32 1h1m1 0h2m1 0h1m1 0h2m1 0h4m2 0h1m1 0h1m1 0h2m1 0h1m4 0h1m1 0h1m-31 1h1m1 0h1m3 0h1m1 0h2m1 0h8m2 0h1m4 0h2m1 0h3m-32 1h1m1 0h1m2 0h1m2 0h6m4 0h1m3 0h4m1 0h1m1 0h3m-32 1h4m2 0h2m2 0h2m1 0h1m1 0h2m1 0h3m1 0h7m2 0h2m-25 1h1m1 0h1m3 0h3m1 0h3m1 0h1m1 0h1m3 0h1m1 0h1m1 0h1m-33 1h7m2 0h3m1 0h1m1 0h2m1 0h1m4 0h2m1 0h1m1 0h1m1 0h2m-32 1h1m5 0h1m2 0h4m3 0h1m2 0h1m2 0h3m3 0h3m-31 1h1m1 0h3m1 0h1m3 0h2m1 0h1m4 0h2m4 0h6m-30 1h1m1 0h3m1 0h1m2 0h2m1 0h1m1 0h1m1 0h2m7 0h1m1 0h2m1 0h3m-33 1h1m1 0h3m1 0h1m2 0h1m4 0h1m1 0h1m2 0h1m3 0h2m2 0h3m1 0h2m-33 1h1m5 0h1m2 0h2m1 0h1m2 0h2m1 0h3m4 0h6m-31 1h7m1 0h3m2 0h2m2 0h1m1 0h1m3 0h2m2 0h1m3 0h1"/></svg></div>
@@ -126,7 +124,6 @@ function draw(){
   $('nbRow').hidden=!fives;
   document.querySelectorAll('.step').forEach(e=>{const k=e.dataset.k,v=s[k]+Number(e.dataset.d);e.disabled=v<0||v>(k==='nb'?fives:150)});
 }
-$('qrBtn').onclick=()=>$('qrBox').showModal();
 $('qrIcon').onclick=()=>$('qrBox').showModal();
 function plus2(t){
   const y=t.getFullYear(),m=t.getMonth()+2;
@@ -164,7 +161,7 @@ function show(t){
 }
 document.addEventListener('click',e=>{
   const b=e.target.closest('button');if(b&&b.dataset.tab){show(b.dataset.tab);return}
-  if(!b||b.id==='qrBtn'||b.id==='qrIcon'||b.closest('dialog'))return;
+  if(!b||b.id==='qrIcon'||b.closest('dialog'))return;
   if(b.id==='reset'){setToday();$('got').value='';showUntil()}
   if(b.id==='reset')s={b:0,w:0,q:0,nb:0};else s[b.dataset.k]+=Number(b.dataset.d);
   draw();
